@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\C or C\u002B\u002B\\C\u6E90\u4EE3\u7801\u793A\u4F8B\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6239EDFB-54C4-4D95-8709-6CA879ED9053}|C\u6E90\u4EE3\u7801\u793A\u4F8B\\C\u6E90\u4EE3\u7801\u793A\u4F8B.vcxproj|F:\\C or C\u002B\u002B\\C\u6E90\u4EE3\u7801\u793A\u4F8B\\C\u6E90\u4EE3\u7801\u793A\u4F8B\\C\u6E90\u4EE3\u7801\u793A\u4F8B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6239EDFB-54C4-4D95-8709-6CA879ED9053}|C\u6E90\u4EE3\u7801\u793A\u4F8B\\C\u6E90\u4EE3\u7801\u793A\u4F8B.vcxproj|solutionrelative:C\u6E90\u4EE3\u7801\u793A\u4F8B\\C\u6E90\u4EE3\u7801\u793A\u4F8B.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "C\u6E90\u4EE3\u7801\u793A\u4F8B.cpp",
+              "DocumentMoniker": "F:\\C or C\u002B\u002B\\C\u6E90\u4EE3\u7801\u793A\u4F8B\\C\u6E90\u4EE3\u7801\u793A\u4F8B\\C\u6E90\u4EE3\u7801\u793A\u4F8B.cpp",
+              "RelativeDocumentMoniker": "C\u6E90\u4EE3\u7801\u793A\u4F8B\\C\u6E90\u4EE3\u7801\u793A\u4F8B.cpp",
+              "ToolTip": "F:\\C or C\u002B\u002B\\C\u6E90\u4EE3\u7801\u793A\u4F8B\\C\u6E90\u4EE3\u7801\u793A\u4F8B\\C\u6E90\u4EE3\u7801\u793A\u4F8B.cpp",
+              "RelativeToolTip": "C\u6E90\u4EE3\u7801\u793A\u4F8B\\C\u6E90\u4EE3\u7801\u793A\u4F8B.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-22T03:08:24.444Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
